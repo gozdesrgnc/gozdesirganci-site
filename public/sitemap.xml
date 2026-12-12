@@ -32,4 +32,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://gozdesirganci.com/tools/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://gozdesirganci.com/tr/tools/"/>
   </url>
+  <url><loc>https://gozdesirganci.com/presentations/</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gozdesirganci.com/presentations/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://gozdesirganci.com/tr/presentations/"/>
+  </url>
+  <url><loc>https://gozdesirganci.com/tr/presentations/</loc><lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gozdesirganci.com/presentations/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://gozdesirganci.com/tr/presentations/"/>
+  </url>
 </urlset>
