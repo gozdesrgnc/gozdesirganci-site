@@ -5,5 +5,7 @@
   "assets": {
     "directory": "./public",
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  // Needed by `wrangler preview`, the deploy command Cloudflare runs for PR (non-production) builds
+  "previews": {}
 }
